@@ -1,0 +1,10 @@
+Enter item name (or type 'done' to finish): Apple
+Enter price of the item: 20
+Enter item name (or type 'done' to finish): Bread
+Enter price of the item: 35
+Enter item name (or type 'done' to finish): done
+
+---- Your Shopping Cart ----
+Apple
+Bread
+Total price: 55
